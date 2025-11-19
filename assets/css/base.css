@@ -20,14 +20,26 @@ html {
 }
 /* Test */
 .grid__column-2{
-    padding-left: 12px ;
-    padding-right: 12px ;
+    padding-left: 5px ;
+    padding-right: 5px ;
     width:16.6667%;
 }
 
+.home-product_grid__column-2{
+    padding-left: 5px ;
+    padding-right: 5px ;
+    width:20%;
+}
+
+.footer-grid__column-2{
+    padding-left: 5px ;
+    padding-right: 5px ;
+    width:20%;
+}
+
 .grid__column-10{
-    padding-left: 12px ;
-    padding-right: 12px ;
+    padding-left: 5px ;
+    padding-right: 5px ;
     width:83.3334%;
 }
 
@@ -49,6 +61,8 @@ html {
 .grid__row {
     display: flex;
     flex-wrap: wrap;
+    margin-left:-5px;
+    margin-right:-5px;
 }
 
 /* Animation */
@@ -125,7 +139,7 @@ html {
 
 .btn:hover{
     background-color: rgba(0,0,0,0.15);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 6px 5px rgba(0, 0, 0, 0.2);
     transition: all 0.3s ease;
 }
 
@@ -136,6 +150,39 @@ html {
 
 .btn.btn--primary:hover { 
     background-color: #d33718;
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 6px 5px rgba(0, 0, 0, 0.2);
     transition: all 0.3s ease;
+}
+
+/* Phân trang */
+.pagination{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination-item{
+    list-style: none;
+}
+
+.pagination-item-link{
+    text-decoration: none;
+    font-size: 1.6rem;
+    height: 30px;
+    margin: 0px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px 15px;
+    color: #0006;
+
+}
+.pagination-item-link--is-active{
+    color: var(--white-color);
+    border-radius: 2px;
+    background-color: var(--primary-color);
+}
+
+.pagination-item__icon{
+
 }
