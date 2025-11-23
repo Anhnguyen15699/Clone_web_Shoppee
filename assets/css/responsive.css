@@ -46,12 +46,20 @@
     .footer-bottom{
         margin-top: 0px;
     }
+
+    .mobile_category{
+        display: block;
+    }
 }
 
 /* Only tablet */
 @media (min-width: 740px) and (max-width: 1023px) {
    .hide-on-tablet{
         display: none;
+    }
+
+    .app-content{
+        padding-top: 20px;
     }
 
 }
@@ -104,5 +112,34 @@
 
 .header__mobile-search{
     padding-left: 5px;
+    display: flex;
 }    
+
+.header-logo-img{
+    width: 110px;
+    margin-top: 6px;
+}
+
+.footer_item, .footer__list{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer__list{
+    margin: 0;
+}
+
+.footer__heading{
+    margin-bottom: 10px;
+}
+
+.footer-download{
+    margin-top:10px;
+    justify-content: center;
+}
+.header-search-input, .search-selection-label{
+    font-size: 1rem;
+}
 }
